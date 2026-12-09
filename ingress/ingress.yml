@@ -11,24 +11,24 @@ spec:
   rules:
   - http:
       paths:
-      - path: /nginx(/|$)(.*)
+      - path: / sruthi
         pathType: Prefix
         backend:
           service:
             name: nginx
             port:
               number: 80
-      - path: /httpd(/|$)(.*)
+      - path: / Eesha
         pathType: Prefix
         backend:
           service:
             name: httpd
             port:
               number: 80
-      - path: /(.*)
+      - path: / laxmi
         pathType: Prefix
         backend:
           service:
-            name: nginx
+            name: caddy
             port:
               number: 80
